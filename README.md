@@ -4,6 +4,18 @@ Gebruik AI om direct vanuit Claude Code mooie UI-componenten te genereren in je 
 
 ---
 
+## Hoe open je een terminal?
+
+Een terminal is het tekstvenster waarmee je commando's typt. Zo open je hem:
+
+- **Windows**: druk op `Windows-toets + R`, typ `cmd` en druk op Enter — of zoek naar **"Terminal"** in het Startmenu
+- **Mac**: druk op `Cmd + Spatie`, typ `Terminal` en druk op Enter
+- **Linux**: druk op `Ctrl + Alt + T`
+
+Je ziet nu een zwart (of wit) venster met een knipperende cursor. Typ hier de commando's precies over zoals ze hieronder staan, en druk na elk commando op **Enter**.
+
+---
+
 ## Vereisten
 
 - [Node.js](https://nodejs.org/) (LTS-versie) — controleer met `node --version`
